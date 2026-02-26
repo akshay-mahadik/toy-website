@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akshay Toys World • Bubble Theme</title>
+
+  <!-- CSS file -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bubbles" id="bubbles"></div>
+
+  <div class="wrap">
+    <!-- Header -->
+    <header class="header">
+      <div class="container header-row">
+        <div class="brand">
+          <div class="logo">🧸</div>
+          <div>
+            <h1>AKSHAY TOYS WORLD</h1>
+            <p>FUN • LEARNING • SMILES FOR EVERY CHILD</p>
+          </div>
+        </div>
+
+        <div class="actions">
+          <div class="pill">
+            <span>🔎</span>
+            <input id="searchInput" class="search" type="text" placeholder="Search toys (cars, dolls, puzzles...)" />
+          </div>
+          <button id="searchBtn" class="btn btn-primary" type="button">SEARCH</button>
+          <button id="cartBtn" class="btn btn-dark" type="button">CART <span id="cartCount" class="badgeCount">0</span></button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Nav -->
+    <nav class="nav">
+      <div class="container nav-row">
+        <a href="#products">SHOP</a>
+        <a href="#boys">BOYS</a>
+        <a href="#girls">GIRLS</a>
+        <a href="#age">AGE</a>
+        <a href="#education">EDUCATION</a>
+        <a href="#building">BUILDING</a>
+        <a href="#about">ABOUT</a>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="card hero-main">
+          <div class="tag">🫧 BUBBLE THEME • DYNAMIC UI</div>
+          <h2>THE MOST <span class="pill-highlight">PLAYFUL</span> TOY STORE</h2>
+          <p>
+            Explore <strong>BOYS</strong>, <strong>GIRLS</strong>, <strong>AGE WISE</strong> toys — plus <strong>EDUCATIONAL</strong> and <strong>BUILDING</strong> collections.
+            Use filters, search, and click <strong>DETAILS</strong> for a smooth popup.
+          </p>
+          <div class="hero-buttons">
+            <a class="btn btn-primary" href="#products">SHOP NOW</a>
+            <a class="btn btn-ghost" href="#education">LEARNING TOYS</a>
+          </div>
+        </div>
+
+        <div class="card hero-side">
+          <div class="mini"><strong>🚗 VEHICLE TOYS</strong><span>CARS • TRUCKS • RC</span></div>
+          <div class="mini"><strong>🧩 LEARNING</strong><span>PUZZLES • STEM • ABC</span></div>
+          <div class="mini"><strong>🏗️ BUILDING</strong><span>BLOCKS • SETS • TILES</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filters -->
+    <section class="filters" id="products">
+      <div class="container">
+        <div class="card filters-row">
+          <div class="filters-left">
+            <h3>TOP PICKS</h3>
+            <p>Filter by <strong>CATEGORY</strong>, <strong>AGE</strong>, and try <strong>ONLY DISCOUNT</strong>.</p>
+          </div>
+
+          <div class="filters-controls">
+            <select id="categoryFilter">
+              <option value="all">ALL CATEGORIES</option>
+              <option value="boys">BOYS</option>
+              <option value="girls">GIRLS</option>
+              <option value="plastic">PLASTIC</option>
+              <option value="vehicle">VEHICLE</option>
+              <option value="doll">DOLL</option>
+              <option value="education">EDUCATION</option>
+              <option value="building">BUILDING</option>
+            </select>
+
+            <select id="ageFilter">
+              <option value="all">ALL AGES</option>
+              <option value="0-3">0–3 YEARS</option>
+              <option value="4-6">4–6 YEARS</option>
+              <option value="7-10">7–10 YEARS</option>
+              <option value="11+">11+ YEARS</option>
+            </select>
+
+            <div id="discountToggle" class="toggle" role="switch" aria-checked="false" tabindex="0">
+              <div class="switch"><div class="knob"></div></div>
+              ONLY DISCOUNT
+            </div>
+
+            <button id="resetBtn" class="btn" type="button">RESET</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section class="products">
+      <div class="container">
+        <div id="productGrid" class="grid"></div>
+        <div id="noResults" class="noResults hidden"><strong>NO TOYS FOUND</strong> — TRY ANOTHER SEARCH/FILTER.</div>
+      </div>
+    </section>
+
+    <!-- Sections -->
+    <section id="boys" class="section">
+      <div class="container">
+        <div class="card">
+          <h2>BOYS TOYS (GROUP WISE)</h2>
+          <div class="chips">
+            <span>ACTION FIGURES</span><span>SUPERHERO</span><span>REMOTE CONTROL</span><span>VEHICLES</span><span>SPORTS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="girls" class="section">
+      <div class="container">
+        <div class="card">
+          <h2>GIRLS TOYS (GROUP WISE)</h2>
+          <div class="chips">
+            <span>DOLLS</span><span>DOLL HOUSE</span><span>KITCHEN SET</span><span>SOFT TOYS</span><span>ART & CRAFT</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="age" class="section">
+      <div class="container">
+        <div class="card">
+          <h2>AGE WISE TOYS</h2>
+          <div class="cards4">
+            <div class="smallCard"><strong>0–3 YEARS</strong><span>RATTLES • SOFT • STACKING</span></div>
+            <div class="smallCard"><strong>4–6 YEARS</strong><span>PUZZLES • PRETEND PLAY</span></div>
+            <div class="smallCard"><strong>7–10 YEARS</strong><span>STEM • BUILDING • GAMES</span></div>
+            <div class="smallCard"><strong>11+ YEARS</strong><span>ROBOTICS • STRATEGY</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section">
+      <div class="container">
+        <div class="card">
+          <h2>EDUCATION & LEARNING TOYS</h2>
+          <div class="cards4">
+            <div class="smallCard"><strong>ALPHABET</strong><span>LETTERS • WORDS • PHONICS</span></div>
+            <div class="smallCard"><strong>MATH</strong><span>COUNTING • NUMBERS</span></div>
+            <div class="smallCard"><strong>PUZZLES</strong><span>MEMORY • SHAPES</span></div>
+            <div class="smallCard"><strong>STEM</strong><span>SCIENCE • EXPERIMENTS</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="building" class="section">
+      <div class="container">
+        <div class="card">
+          <h2>BUILDING & CONSTRUCTION TOYS</h2>
+          <div class="cards4">
+            <div class="smallCard"><strong>BLOCKS</strong><span>STACKING BLOCKS</span></div>
+            <div class="smallCard"><strong>BUILD SETS</strong><span>CREATIVE KITS</span></div>
+            <div class="smallCard"><strong>MAGNETIC TILES</strong><span>TILES & SHAPES</span></div>
+            <div class="smallCard"><strong>CONSTRUCTION</strong><span>CRANES • DIGGERS</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="card about-card">
+            <h2>ABOUT OWNER</h2>
+            <p class="owner-name">AKSHAY TUKARAM MAHADIK</p>
+            <p class="owner-muted">KALYAN, MAHARASHTRA</p>
+            <p class="owner-muted">9892788845</p>
+            <p class="owner-muted">akshaymahadik@gmail.com</p>
+          </div>
+
+          <div class="card about-card">
+            <h2>WHY SHOP WITH US?</h2>
+            <div class="chips why-chips">
+              <span>QUALITY CHECKED</span>
+              <span>SAFE MATERIAL</span>
+              <span>BEST PRICES</span>
+              <span>FAST SUPPORT</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer-row">
+        <strong>AKSHAY TOYS WORLD</strong>
+        <span>KALYAN • 9892788845 • akshaymahadik@gmail.com</span>
+      </div>
+      <div class="footer-bottom">© 2026 AKSHAY TOYS WORLD • ALL RIGHTS RESERVED</div>
+    </footer>
+  </div>
+
+  <!-- DETAILS MODAL -->
+  <div id="detailsModal" class="modal" aria-hidden="true">
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head">
+        <h4 id="modalTitle" class="modal-title">TOY DETAILS</h4>
+        <button id="closeModalBtn" class="closeBtn" type="button">CLOSE ✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="detailRow"><span class="detailKey">NAME</span><span id="dName" class="detailVal">-</span></div>
+        <div class="detailRow"><span class="detailKey">CATEGORY</span><span id="dCategory" class="detailVal">-</span></div>
+        <div class="detailRow"><span class="detailKey">AGE</span><span id="dAge" class="detailVal">-</span></div>
+        <div class="detailRow"><span class="detailKey">PRICE</span><span id="dPrice" class="detailVal">-</span></div>
+        <div class="detailRow"><span class="detailKey">DISCOUNT</span><span id="dDiscount" class="detailVal">-</span></div>
+      </div>
+      <div class="modal-actions">
+        <button id="modalAddBtn" class="smallBtn primary" type="button">ADD TO CART</button>
+        <button id="modalOkBtn" class="smallBtn" type="button">OK</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toastWrap" class="toastWrap"></div>
+
+  <!-- JS file -->
+  <script src="script.js"></script>
+</body>
+</html>
